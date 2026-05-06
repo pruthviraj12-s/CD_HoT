@@ -1,0 +1,11 @@
+Enter 5 subject marks:
+70
+80
+90
+60
+75
+
+----- OUTPUT -----
+Total Marks = 375
+Average = 75.00
+Result = PASS

@@ -1,0 +1,8 @@
+Problem Understanding:
+The program processes marks of a student using arrays and structures.
+
+Logic Used:
+An array is used to store marks. Total and average are calculated using loops.
+
+Threshold Justification:
+If average marks are greater than or equal to 50, the student is considered PASS. Otherwise FAIL.
